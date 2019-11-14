@@ -1,0 +1,91 @@
+<h2>url</h2>
+/accounts/register/                           <!-- Write your url-->
+
+<h2>inputs</h2>
+<h3>methode:</h3>
+post                                         <!-- write your method -->
+
+<h3>format:</h3>
+
+                                             <!-- write your format of input -->
+<pre><code>
+{"username":<username>,
+"password":<password>,
+"password_confirm":<password_confirm> ,
+"email":<email>
+}
+</code></pre>
+
+
+<h3>example:</h3>                         
+                                             <!-- write your example of input -->
+<pre><code>
+{"username":"amir",
+"password":"amir.sed1376",
+"password_confirm":"amir.sed1376",
+"email":"amirreza.seddighin1376@gmail.com"
+}
+</code></pre>
+
+
+<h2>outputs</h2>
+
+if  username already exists.
+<pre><code>
+{
+    "username": [
+        "A user with that username already exists."
+    ]
+}
+</code></pre>
+
+if password != password_confirm:
+<pre><code>
+{
+    "non_field_errors": [
+        "Passwords don't match"
+    ]
+}
+</code></pre>
+
+if email is invalid:
+<pre><code>
+{
+    "email": [
+        "Enter a valid email address."
+    ]
+}
+</code></pre>
+
+if len of password is less than 8:
+<pre><code>
+{
+    "password": [
+        "This password is too short. It must contain at least 8 characters."
+    ]
+}
+</code></pre>
+
+if all is true:
+<pre><code>
+{
+    "id": <id>,
+    "username": <username>,
+    "first_name": "",
+    "last_name": "",
+    "email": <email>
+}
+</code></pre>
+*note : you can send first_name and last_name but not needed*
+
+example of output:
+<pre><code>
+{
+    "id": 5,
+    "username": "amir",
+    "first_name": "",
+    "last_name": "",
+    "email": "amirreza.seddighin1376@gmail.com"
+}
+
+
