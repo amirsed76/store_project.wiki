@@ -1,0 +1,63 @@
+<h2>url</h2>
+/store/show_basket                           <!-- Write your url-->
+
+<h2>inputs</h2>
+<h3>methode:</h3>
+GET                                         <!-- write your method -->
+
+<h3>format:</h3>
+
+                                             <!-- write your format of input -->
+<pre><code>
+/store/show_basket/<ip_basket>
+</code></pre>
+<h3>example:</h3>                         
+                                             <!-- write your example of input -->
+/store/show_basket/13
+
+<h2>outputs</h2>
+
+if this basket is not existed:
+<pre><code>
+{
+    "exist": false,
+    "content": []
+}
+</code></pre>
+
+if basket is existed:
+<pre><code>
+{
+    "exist": true,
+    "content": [
+        {
+            "goods_id": <goods_id> ,
+            "number": <number>,
+            "sum": <sum>
+        },
+            ...
+    ]
+}
+</code></pre>
+
+<h3>note:</h3>
+<p>client must be request to the /store/goods/<'goods_id'> and get information of goods </p>
+example of output:
+<pre><code>
+{
+    "exist": true,
+    "content": [
+        {
+            "goods_id": 13,
+            "number": 5,
+            "sum": 13000
+        },
+        {
+            "goods_id": 14,
+            "number": 3,
+            "sum": 75000
+        }
+    ]
+}
+
+
