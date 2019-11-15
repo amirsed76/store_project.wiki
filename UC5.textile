@@ -44,3 +44,34 @@ GET
 }
 
 </pre></code>
+
+<h1>get product image urls</h1>
+
+<h3>url</h3>
+<pre><code>
+store/products/<product_id>/images/
+
+</pre></code>
+
+<h3>method</h3>
+GET
+
+<h3>output format</h3>
+<pre><code>
+{
+    “images”: <image_url_list>
+}
+
+</pre></code>
+
+<h3>example</h3>
+<pre><code>
+{
+    “images”: [
+                  <image_url>,
+                  <image_url>,
+                  ...
+              ]
+}
+
+</pre></code>
