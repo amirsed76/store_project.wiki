@@ -127,3 +127,59 @@ GET
 }
 
 </pre></code>
+
+<h1>add comment</h1>
+
+<h3>url</h3>
+<pre><code>
+/store/products/<product_id>/comments/
+
+</pre></code>
+
+<h3>method</h3>
+POST
+
+<h3>input format</h3>
+<pre><code>
+{
+    “text”: <string>
+}
+
+</pre></code>
+
+<h3>example</h3>
+<pre><code>
+{
+    “text”: “very useful.”
+}
+
+</pre></code>
+
+<h3>output format</h3>
+<pre><code>
+{
+    “result”: <bool>,
+    “message”: <string>,
+    “id”: <int>,
+    “text”: <string>
+}
+
+</pre></code>
+
+<h3>example</h3>
+<pre><code>
+{
+    “result”: true,
+    “message”: “ارسال نظر با موفقیت انجام شد.”,
+    “id”: 5,
+    “text”: “very useful”
+}
+</pre></code>
+<h3>or</h3>
+<pre><code>
+
+{
+    “result”: false,
+    “message”: “ارسال نظر با خطا مواجه شد.”,
+}
+</pre></code>
