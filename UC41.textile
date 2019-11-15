@@ -1,0 +1,30 @@
+<h2>url</h2>
+/communicate_seller/{seller_id}                          <!-- Write your url-->
+
+
+<h3>method:</h3>
+GET                                         <!-- write your method -->
+
+<h3>example:</h3>                         
+                                             <!-- write your example of input -->
+/communicate_seller/3
+
+<h2>output format</h2>
+<pre><code>
+        {
+            "seller_id": <int> ,
+            "Email": <String>,
+            "phone_number": <String>
+        }
+
+</code></pre>
+
+<h3>output example:</h3>
+
+<pre>
+        {
+            "seller_id":3 ,
+            "Email": "amirhossein@gmail.com",
+            "phone_number":"09120558801"
+        }
+</pre>
