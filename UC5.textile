@@ -175,7 +175,8 @@ POST
     “text”: “very useful”
 }
 </pre></code>
-<h3>or</h3>
+<h3>or
+</h3>
 <pre><code>
 
 {
