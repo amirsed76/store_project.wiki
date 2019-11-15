@@ -1,4 +1,5 @@
 <h2>url</h2>
 <pre><code>
 store/products/<product_id>/brief/
+
 </pre></code>
