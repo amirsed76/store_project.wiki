@@ -45,7 +45,7 @@ GET
 
 </pre></code>
 
-<h1>get product image urls</h1>
+<h1>get product's image urls</h1>
 
 <h3>url</h3>
 <pre><code>
@@ -72,6 +72,58 @@ GET
                   <image_url>,
                   ...
               ]
+}
+
+</pre></code>
+
+<h1>show product's comments</h1>
+
+<h3>url</h3>
+<pre><code>
+/store/products/<product_id>/comments/
+
+</pre></code>
+
+<h3>method</h3>
+GET
+
+<h3>output format</h3>
+<pre><code>
+{
+    “isBought”: <bool>,
+    “count”: <int>,
+    “next”: <next_page_url>,
+    “previous”: <previous_page_url>,
+    “results”: <json_list>
+}
+
+</pre></code>
+
+<h3>example</h3>
+<pre><code>
+{
+    “isBought”: true,
+    “count”: 100,
+    “next”: “/store/products/1/comments/?limit=10&offset=30”,
+    “previous”: “/store/products/1/ comments/?limit=10&offset=10”,
+    “results”: [
+                   {
+                       “id”: 2,
+                       “user”: {
+                                   “id”: 2,
+                                   “name”: “ghazal”,
+                               },
+                       “text”: “very good!”
+                    },
+                    {       
+                        “id”: 10,
+                        “user”: {
+                                    “id”: 3,
+                                    “name”: “ali”,
+                                },
+                         “text”: “not bad”
+                     }
+                 ]
 }
 
 </pre></code>
