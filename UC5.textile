@@ -1,14 +1,14 @@
-product information (brief)
-<h2>url</h2>
+<h1>product information (brief)</h1>
+<h3>url</h3>
 <pre><code>
 store/products/<product_id>/brief/
 
 </pre></code>
 
-<h2>method</h2>
+<h3>method</h3>
 GET
 
-<h2>output format</h2>
+<h3>output format</h3>
 <pre><code>
 {
     “id”: < int>,
