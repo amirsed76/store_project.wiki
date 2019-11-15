@@ -1,0 +1,2 @@
+<h2>url</h2>
+store/products/<product_id>/brief/
