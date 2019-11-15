@@ -1,5 +1,21 @@
+product information (brief)
 <h2>url</h2>
 <pre><code>
 store/products/<product_id>/brief/
 
+</pre></code>
+
+<h3>method</h3>
+GET
+
+<h2>output format</h2>
+<pre><code>
+{
+    “id”: < int>,
+    “name”: <string>,
+    “price”: <string>,
+    “image”: <image_url >,
+    “count”: <int>,
+    “category”: <json_list>
+}
 </pre></code>
