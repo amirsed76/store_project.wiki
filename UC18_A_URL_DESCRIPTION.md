@@ -1,5 +1,5 @@
 **Request Url :**    
-<username>/purchased-products/
+<username>/purchased-list/
 ***
 **Request Method** :     
 GET
