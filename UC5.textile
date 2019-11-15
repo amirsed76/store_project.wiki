@@ -30,17 +30,17 @@ GET
     “image”: <image_url>,
     “count”: 100,
     “category”: [
-                             {
-                                  “id”: 1,
-                                  “name”: “کامپیوتر”,
-                                  “link”: “/store/products?category=1”
-                              },
-                              {
-                                   “id”: 5,
-                                   “name”: “برنامه نویسی”,
-                                   “link”: “/store/products?category=5”
-                              },
-	              ],
+                    {
+                        “id”: 1,
+                        “name”: “کامپیوتر”,
+                        “link”: “/store/products?category=1”
+                    },
+                    {
+                        “id”: 5,
+                        “name”: “برنامه نویسی”,
+                        “link”: “/store/products?category=5”
+                    },
+	        ],
 }
 
 </pre></code>
