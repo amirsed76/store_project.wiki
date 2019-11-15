@@ -1,0 +1,51 @@
+<h2>url</h2>
+/my_page/my_orders                           <!-- Write your url-->
+
+<h2>inputs</h2>
+<h3>methode:</h3>
+GET                                         <!-- write your method -->
+
+<h2>outputs</h2>
+
+if user dosn't have order list:
+<pre><code>
+{
+    "exist": false,
+    "content": []
+}
+</code></pre>
+
+if user has order list:
+<pre><code>
+{
+    "exist": true,
+    "content": [
+        {
+            "goods_id": <goods_id> ,
+            "Tracking_Code": <Tracking_Code>,
+        },
+            ...
+    ]
+}
+</code></pre>
+
+<h3>note:</h3>
+<p>client must be request to the /store/goods/<'goods_id'> and get information of goods </p>
+example of output:
+<pre><code>
+{
+    "exist": true,
+    "content": [
+        {
+            "goods_id": 13,
+            "Tracking_Code": 55864745,
+        },
+        {
+            "goods_id": 14,
+            "Tracking_Code": 62148321,
+
+        }
+    ]
+}
+
+
