@@ -1,3 +1,5 @@
+<h1>information of usecase </h1>
+show basket
 <h2>url</h2>
 /store/show_basket                           <!-- Write your url-->
 
