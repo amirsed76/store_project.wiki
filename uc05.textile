@@ -1,5 +1,4 @@
-<h2>information of usecase</h2>
-<p>product information (brief)</p>
+<h1>1-product information (brief)</h1>
 <h3>url</h3>
 <pre><code>
 store/products/<product_id>/brief/
@@ -46,7 +45,7 @@ GET
 
 </pre></code>
 
-<h1>get product's image urls</h1>
+<h1>2-get product's image urls</h1>
 
 <h3>url</h3>
 <pre><code>
@@ -77,7 +76,7 @@ GET
 
 </pre></code>
 
-<h1>show product's comments</h1>
+<h1>3-show product's comments</h1>
 
 <h3>url</h3>
 <pre><code>
@@ -129,7 +128,7 @@ GET
 
 </pre></code>
 
-<h1>add comment</h1>
+<h1>4-add comment</h1>
 
 <h3>url</h3>
 <pre><code>
@@ -185,7 +184,7 @@ POST
 }
 </pre></code>
 
-<h1>show product information (complete)</h1>
+<h1>5-show product information (complete)</h1>
 <h3>url</h3>
 <pre><code>
 store/products/<product_id>/
@@ -247,7 +246,7 @@ GET
 
 </pre></code>
 
-<h1>add product to cart</h1>
+<h1>6-add product to cart</h1>
 
 <h3>url</h3>
 <pre><code>
