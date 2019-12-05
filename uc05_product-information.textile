@@ -1,4 +1,5 @@
-<h1>product information (brief)</h1>
+<h2>information of usecase</h2>
+product information (brief)
 <h3>url</h3>
 <pre><code>
 store/products/<product_id>/brief/
