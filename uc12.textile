@@ -34,19 +34,17 @@ if user has order list:
 example of output:
 <pre><code>
 {
-    "exist": true,
     "content": [
                   {
                       "goods_id": 13,
-            "Tracking_Code": 55864745,
-        },
-        {
-            "goods_id": 14,
-            "Tracking_Code": 62148321,
-
-        }
-    ]
+                      "Tracking_Code": 55864745,
+                   },
+                   {
+                      "goods_id": 14,
+                      "Tracking_Code": 62148321,
+                   }
+                ]
 }
-</code><pre>
+</code></pre>
 
 
