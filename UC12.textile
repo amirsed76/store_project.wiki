@@ -15,17 +15,16 @@ if user dosn't have order list:
     "content": []
 }
 </code></pre>
-
 if user has order list:
 <pre><code>
 {
-
-    "content": [
-        {
-            "goods_id": <goods_id> ,
-            "Tracking_Code": <Tracking_Code>,
-        },
-            ...
+    "content":
+    [
+      {
+         "goods_id": <goods_id> ,
+         "Tracking_Code": <Tracking_Code>,
+      }
+      ...
     ]
 }
 </code></pre>
@@ -37,8 +36,8 @@ example of output:
 {
     "exist": true,
     "content": [
-        {
-            "goods_id": 13,
+                  {
+                      "goods_id": 13,
             "Tracking_Code": 55864745,
         },
         {
@@ -48,5 +47,6 @@ example of output:
         }
     ]
 }
+</code><pre>
 
 
