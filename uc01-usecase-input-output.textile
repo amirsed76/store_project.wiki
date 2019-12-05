@@ -1,3 +1,5 @@
+<h2>informatio of usecase</h2>
+registeration in site
 <h2>url</h2>
 /accounts/register/                           <!-- Write your url-->
 
