@@ -20,7 +20,6 @@ GET                                         <!-- write your method -->
 if this basket is not existed:
 <pre><code>
 {
-    "exist": false,
     "content": []
 }
 </code></pre>
@@ -28,7 +27,6 @@ if this basket is not existed:
 if basket is existed:
 <pre><code>
 {
-    "exist": true,
     "content": [
         {
             "goods_id": <goods_id> ,
@@ -45,7 +43,6 @@ if basket is existed:
 example of output:
 <pre><code>
 {
-    "exist": true,
     "content": [
         {
             "goods_id": 13,
