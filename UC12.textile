@@ -12,7 +12,6 @@ GET                                         <!-- write your method -->
 if user dosn't have order list:
 <pre><code>
 {
-    "exist": false,
     "content": []
 }
 </code></pre>
@@ -20,7 +19,7 @@ if user dosn't have order list:
 if user has order list:
 <pre><code>
 {
-    "exist": true,
+
     "content": [
         {
             "goods_id": <goods_id> ,
