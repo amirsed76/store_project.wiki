@@ -110,6 +110,32 @@ post                                         <!-- write your method -->
 
 
 <h2>outputs</h2>
+if old_password is wrong :
+<pre><code>
+{
+    "old_password": [
+        "Old password is not correct"
+    ]
+}
+</code></pre>
+if password != password_confirm:
+<pre><code>
+{
+    "non_field_errors": [
+        "Passwords don't match"
+    ]
+}
+</code></pre>
+
+if len of password is less than 8:
+<pre><code>
+{
+    "password": [
+        "This password is too short. It must contain at least 8 characters."
+    ]
+}
+</code></pre>
+
 
 
 
