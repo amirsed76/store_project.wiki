@@ -1,5 +1,4 @@
-<h2>informatio of usecase</h2>
-edit profile in site
+<h1>edit profile in site </h1>
 <h2>url</h2>
 /accounts/profile/
 
@@ -78,5 +77,42 @@ example of output:
     "email": "amirreza.seddighin1477@gmail.com"
 }
 </code></pre>
+ ____________________________________________
+<h1>change password </h1>
+<h2>url</h2>
+accounts/change-password/
+
+<h2>inputs</h2>
+<h3>methode:</h3>
+post                                         <!-- write your method -->
+
+<h3>format:</h3>
+
+                                            
+<pre><code>
+{
+    "old_password": "",
+    "password": "",
+    "password_confirm": ""
+}
+</code></pre>
+
+
+<h3>example:</h3>                         
+                                             <!-- write your example of input -->
+<pre><code>
+{
+    "old_password": "amir1",
+    "password": "amir2",
+    "password_confirm": "amir3"
+}
+</code></pre>
+
+
+<h2>outputs</h2>
+
+
+
+
 
 
