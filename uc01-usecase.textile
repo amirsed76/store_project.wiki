@@ -36,7 +36,8 @@ if  username already exists.
 <pre><code>
 {
     "username": [
-        "A user with that username already exists."
+        "costumer with this username already exists."
+
     ]
 }
 </code></pre>
