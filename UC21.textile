@@ -1,0 +1,82 @@
+<h2>informatio of usecase</h2>
+edit profile in site
+<h2>url</h2>
+/accounts/profile/
+
+<h2>inputs</h2>
+<h3>methode:</h3>
+post                                         <!-- write your method -->
+
+<h3>format:</h3>
+
+                                             <!-- write your format of input -->
+<pre><code>
+{
+    "first_name": "",#Optional
+    "last_name": "",#Optional
+    "username": "<username>" ,
+    "email": "<email>"
+}
+</code></pre>
+
+
+<h3>example:</h3>                         
+                                             <!-- write your example of input -->
+<pre><code>
+{
+    "first_name": "amirreza",#Optional
+    "last_name": "seddighin",#Optional
+    "username": "amir1442" ,
+    "email": "amirreza.seddighin1477@gmail.com"
+}
+</code></pre>
+
+
+<h2>outputs</h2>
+
+if  username already exists.
+<pre><code>
+{
+    {
+    "username": [
+        "costumer with this username already exists."
+    ]
+}
+}
+</code></pre>
+
+
+if email is invalid:
+<pre><code>
+{
+    "email": [
+        "Enter a valid email address."
+    ]
+}
+</code></pre>
+
+
+if all is true:
+<pre><code>
+{
+    "id": <id>,
+    "username": <username>,
+    "first_name": "",
+    "last_name": "",
+    "email": <email>
+}
+</code></pre>
+*note : you can send first_name and last_name but not needed*
+
+example of output:
+<pre><code>
+<pre><code>
+{
+    "first_name": "amirreza",
+    "last_name": "seddighin",
+    "username": "amir1442" ,
+    "email": "amirreza.seddighin1477@gmail.com"
+}
+</code></pre>
+
+
