@@ -5,7 +5,7 @@
 <h1>1-product information (brief)</h1>
 <h3>url</h3>
 <pre><code>
-store/products/<product_id>/brief/
+store/product/<product_id>/
 
 </pre></code>
 
@@ -18,9 +18,8 @@ GET
     “id”: < int>,
     “name”: <string>,
     “price”: <string>,
-    “image”: <image_url >,
     “count”: <int>,
-    “category”: <json_list>
+    “category”: <string>
 }
 
 </pre></code>
