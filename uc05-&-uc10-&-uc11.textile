@@ -59,7 +59,7 @@ GET
 
 <h3>output format</h3>
 <pre><code>
-{
+
     [
     {
         "id": <int>,
@@ -68,7 +68,6 @@ GET
     },
     ...
 ]
-}
 
 </pre></code>
 
