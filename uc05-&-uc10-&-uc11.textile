@@ -60,21 +60,32 @@ GET
 <h3>output format</h3>
 <pre><code>
 {
-    “images”: <image_url_list>
+    [
+    {
+        "id": <int>,
+        "imageContent": <url>
+        "product": <int>(id)
+    },
+    ...
+]
 }
 
 </pre></code>
 
 <h3>example</h3>
 <pre><code>
-{
-    “images”: [
-                  <image_url>,
-                  <image_url>,
-                  ...
-              ]
-}
-
+[
+    {
+        "id": 1,
+        "imageContent": "http://127.0.0.1:8000/media/product/Ultra_HD_8k_Wallpapers_09_-_p30download.com_37.jpg",
+        "product": 1
+    },
+    {
+        "id": 2,
+        "imageContent": "http://127.0.0.1:8000/media/product/Ultra_HD_8k_Wallpapers_09_-_p30download.com_28.jpg",
+        "product": 1
+    }
+]
 </pre></code>
 
 <h1>3-show product's comments</h1>
