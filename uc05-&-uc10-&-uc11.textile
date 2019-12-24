@@ -2,7 +2,7 @@
 <p>shopping</p>
 <p>this usecase has 6 segments </p>
 <p>note : page of bank checked later </p>
-<h1>1-product information (brief)</h1>
+<h1>1-product information</h1>
 <h3>url</h3>
 <pre><code>
 store/product/<product_id>/
@@ -195,67 +195,6 @@ POST
 }
 </pre></code>
 
-<h1>5-show product information (complete)</h1>
-<h3>url</h3>
-<pre><code>
-store/products/<product_id>/
-
-</pre></code>
-
-<h3>method</h3>
-GET
-
-<h3>output format</h3>
-<pre><code>
-{
-    “id”: <int>,
-    “name”: <string>,
-    “price”: <string >,
-    “images”: <image_url_list >,
-    “count”: <int>,
-    “category”: <json_list>
-    “description”: “”,
-    “colors”: [],
-    “secondhand”: false,
-    “seller”: <json>,
-}
-
-</pre></code>
-
-<h3>example</h3>
-<pre><code>
-{
-    “id”: 3,
-    “name”: “آموزش جنگو”,
-    “price”: “60000”,
-    “images”: [
-                  <image_url>,
-                  <image_url>,
-                  ...
-              ],
-    “count”: 100,
-    “category”: [
-                    {
-                        “id”: 1,
-                        “name”: “کامپیوتر”,
-                        “link”: “/store/products?category=1”
-                    },
-                    {
-                        “id”: 5,
-                        “name”: “برنامه نویسی”,
-                        “link”: “/store/products?category=5”
-                    },
-	        ],
-    “description”: “”,
-    “colors”: [],
-    “secondhand”: false,
-    “seller”: {
-                  “id”: 3,
-                  “name”: “کتاب فروشی البرز”,
-              }
-}
-
-</pre></code>
 
 <h1>6-add product to cart</h1>
 
