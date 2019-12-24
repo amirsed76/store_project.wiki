@@ -15,11 +15,16 @@ GET
 <h3>output format</h3>
 <pre><code>
 {
-    “id”: < int>,
-    “name”: <string>,
-    “price”: <string>,
-    “count”: <int>,
-    “category”: <string>
+    "id": <int>,
+    "category":<string>",
+    "color": <string>,
+    "count": <int>,
+    "description": <string>,
+    "isStock": <bool>,
+    "name": <string>,
+    "Price": <int>,
+    "recordTime": <string>,
+    "salesman": <int>(id)
 }
 
 </pre></code>
@@ -27,23 +32,16 @@ GET
 <h3>example</h3>
 <pre><code>
 {
-    “id”: 12,
-    “name”: “آموزش جنگو”,
-    “price”: “60000”,
-    “image”: <image_url>,
-    “count”: 100,
-    “category”: [
-                    {
-                        “id”: 1,
-                        “name”: “کامپیوتر”,
-                        “link”: “/store/products?category=1”
-                    },
-                    {
-                        “id”: 5,
-                        “name”: “برنامه نویسی”,
-                        “link”: “/store/products?category=5”
-                    },
-	        ],
+    "id": 1,
+    "category": "electronic",
+    "color": "black",
+    "count": 13,
+    "description": "",
+    "isStock": false,
+    "name": "sada",
+    "Price": 12000,
+    "recordTime": "2019-12-24T03:16:47.020626Z",
+    "salesman": 1
 }
 
 </pre></code>
