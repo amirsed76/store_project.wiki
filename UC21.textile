@@ -1,34 +1,19 @@
 <h1>edit profile in site </h1>
 <h2>url</h2>
-/accounts/profile/
-
-<h2>inputs</h2>
-<h3>methode:</h3>
-post                                         <!-- write your method -->
+POST /rest-auth/user/
 
 <h3>format:</h3>
 
                                              <!-- write your format of input -->
 <pre><code>
 {
-    "first_name": "",#Optional
-    "last_name": "",#Optional
-    "username": "<username>" ,
-    "email": "<email>"
-}
-</code></pre>
-
-
-<h3>example:</h3>                         
-                                             <!-- write your example of input -->
-<pre><code>
 {
-    "first_name": "amirreza",#Optional
-    "last_name": "seddighin",#Optional
-    "username": "amir1442" ,
-    "email": "amirreza.seddighin1477@gmail.com"
+    "username": "amirreza",
+    "email": "amirreza@gmail.com"
+}
 }
 </code></pre>
+
 
 
 <h2>outputs</h2>
@@ -57,13 +42,7 @@ if email is invalid:
 
 if all is true:
 <pre><code>
-{
-    "id": <id>,
-    "username": <username>,
-    "first_name": "",
-    "last_name": "",
-    "email": <email>
-}
+
 </code></pre>
 *note : you can send first_name and last_name but not needed*
 
@@ -71,43 +50,29 @@ example of output:
 <pre><code>
 <pre><code>
 {
-    "first_name": "amirreza",
-    "last_name": "seddighin",
-    "username": "amir1442" ,
-    "email": "amirreza.seddighin1477@gmail.com"
+
+{
+    "username": "amirreza",
+    "email": "amirre2za@gmail.com"
+}
 }
 </code></pre>
  ____________________________________________
 <h1>change password </h1>
 <h2>url</h2>
-accounts/change-password/
+GET /rest-auth/password/reset/confirm/
 
-<h2>inputs</h2>
-<h3>methode:</h3>
-post                                         <!-- write your method -->
 
-<h3>format:</h3>
-
-                                            
-<pre><code>
 {
-    "old_password": "",
-    "password": "",
-    "password_confirm": ""
+    "new_password1": "",
+    "new_password2": "",
+    "uid": "",
+    "token": ""
 }
 </code></pre>
 
 
-<h3>example:</h3>                         
                                              <!-- write your example of input -->
-<pre><code>
-{
-    "old_password": "amir1",
-    "password": "amir2",
-    "password_confirm": "amir3"
-}
-</code></pre>
-
 
 <h2>outputs</h2>
 if old_password is wrong :
