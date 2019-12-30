@@ -16,7 +16,7 @@ POST /rest-auth/login/                         <!-- Write your url -->
 
 }
 </code></pre>
-
+note : email is optional
 
 <h2>outputs</h2>
 
