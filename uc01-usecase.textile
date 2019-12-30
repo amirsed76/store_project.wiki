@@ -1,15 +1,8 @@
 <h2>informatio of usecase</h2>
 registeration in site
 <h2>url</h2>
-/accounts/register/                           <!-- Write your url-->
+POST /rest-auth/registration/
 
-<h2>inputs</h2>
-<h3>methode:</h3>
-post                                         <!-- write your method -->
-
-<h3>format:</h3>
-
-                                             <!-- write your format of input -->
 <pre><code>
 {"username":<username>,
 "password":<password>,
@@ -22,10 +15,11 @@ post                                         <!-- write your method -->
 <h3>example:</h3>                         
                                              <!-- write your example of input -->
 <pre><code>
-{"username":"amir",
-"password":"amir.sed1376",
-"password_confirm":"amir1442",
-"email":"amirreza.seddighin1477@gmail.com"
+{
+    "username": "",
+    "email": "",
+    "password1": "",
+    "password2": ""
 }
 </code></pre>
 
@@ -35,18 +29,18 @@ post                                         <!-- write your method -->
 if  username already exists.
 <pre><code>
 {
+   
     "username": [
-        "costumer with this username already exists."
-
-    ]
+        "Customer with this username already exists."
+    ],
 }
 </code></pre>
 
-if password != password_confirm:
+if password != password2:
 <pre><code>
 {
-    "non_field_errors": [
-        "Passwords don't match"
+"non_field_errors": [
+        "The two password fields didn't match."
     ]
 }
 </code></pre>
@@ -56,6 +50,15 @@ if email is invalid:
 {
     "email": [
         "Enter a valid email address."
+    ]
+}
+</code></pre>
+
+if email is registered:
+<pre><code>
+{
+    "email": [
+        "A user is already registered with this e-mail address."
     ]
 }
 </code></pre>
@@ -72,11 +75,8 @@ if len of password is less than 8:
 if all is true:
 <pre><code>
 {
-    "id": <id>,
-    "username": <username>,
-    "first_name": "",
-    "last_name": "",
-    "email": <email>
+    "key": "b3d59e107d96b58658b6034b6c56ddea0edd30c8"
+
 }
 </code></pre>
 *note : you can send first_name and last_name but not needed*
