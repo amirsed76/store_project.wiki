@@ -1,28 +1,19 @@
 <h2>informatio of usecase</h2>
 login in site
 <h2>url</h2>
-/accounts/login/                           <!-- Write your url -->
+POST /rest-auth/login/                         <!-- Write your url -->
 
-<h2>inputs</h2>
-<h3>methode:</h3>
-post                                         <!-- write your method -->
+                                <!-- write your method -->
 
 <h3>format: </h3>
 
 <pre><code>
 {
-"login":<username>,
-"password":<password>,
-}
-</code></pre>
 
+    "username": "",
+    "email": "",
+    "password": ""
 
-<h3>example:</h3>                         
-                                             <!-- write your example of input -->
-<pre><code>
-{
-"login":"amir",
-"password":"amir1442",
 }
 </code></pre>
 
@@ -33,7 +24,9 @@ if  username or password is wrong :
 
 <pre><code>
 {
-    "detail": "Login or password invalid."
+    "non_field_errors": [
+        "Unable to log in with provided credentials."
+    ]
 }
 </code></pre>
 
@@ -41,7 +34,7 @@ if all is True :
 <pre><code>
 
 {
-    "detail": "Login successful"
+    "key": "f0570c28677f3683bb588adf2fff38806a47b4f3"
 }
 </code></pre>
 
