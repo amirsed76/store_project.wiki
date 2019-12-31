@@ -19,25 +19,17 @@ GET                                         <!-- write your method -->
 
 <h2>outputs</h2>
 
-if this basket is not existed:
-<pre><code>
-{
-    "content": []
-}
-</code></pre>
-
-if basket is existed:
-<pre><code>
-{
-    "content": [
-        {
-            "goods_id": <goods_id> ,
-            "number": <number>,
-            "sum": <sum>
-        },
-            ...
-    ]
-}
+<pre><code>[
+    {
+        "id": <basket_id>,
+        "products": <id_lists>,
+        "paymentStatus": <paymentStatus>,
+        "recordTime": <Datetime>,
+        "trackingCode": <string>,
+        "payTime": <Datetime>,
+        "customer": <customer_id>
+    }
+]
 </code></pre>
 
 <h3>note:</h3>
