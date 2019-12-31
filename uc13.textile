@@ -43,20 +43,18 @@ if basket is existed:
 <h3>note:</h3>
 <p>client must be request to the /store/goods/<'goods_id'> and get information of goods </p>
 example of output:
-<pre><code>
-{
-    "content": [
-        {
-            "goods_id": 13,
-            "number": 5,
-            "sum": 13000
-        },
-        {
-            "goods_id": 14,
-            "number": 3,
-            "sum": 75000
-        }
-    ]
-}
-
+<pre><code>[
+    {
+        "id": 1,
+        "products": [
+            1
+        ],
+        "paymentStatus": "pr",
+        "recordTime": "2019-12-31T11:51:52.381270Z",
+        "trackingCode": "",
+        "payTime": null,
+        "customer": 2
+    }
+]
+</pre></code>
 
