@@ -4,7 +4,7 @@ show basket
 /store/baskets/                           <!-- Write your url-->
 
 <h2>inputs</h2>
-<h3>methode:</h3>
+<h3>method:</h3>
 GET                                         <!-- write your method -->
 
 <h3>format:</h3>
@@ -32,6 +32,9 @@ GET                                         <!-- write your method -->
     ...
 ]
 </code></pre>
+
+<h2>Status</h2>
+<p>HTTP 200 OK</p>
 
 <h3>note:</h3>
 <p>client must be request to the /store/basketproducts/< basketproduct_id >/ and get information of basket products </p>
