@@ -28,7 +28,8 @@ GET                                         <!-- write your method -->
         "trackingCode": <string>,
         "payTime": <Datetime>,
         "customer": <customer_id>
-    }
+    },
+    ...
 ]
 </code></pre>
 
