@@ -1,7 +1,7 @@
 <h1>information of usecase </h1>
 show basket
 <h2>url</h2>
-/store/show_basket                           <!-- Write your url-->
+/store/baskets/                           <!-- Write your url-->
 
 <h2>inputs</h2>
 <h3>methode:</h3>
@@ -11,11 +11,11 @@ GET                                         <!-- write your method -->
 
                                              <!-- write your format of input -->
 <pre><code>
-/store/show_basket/<ip_basket>
+/store/show_basket/< basket_id >/
 </code></pre>
 <h3>example:</h3>                         
                                              <!-- write your example of input -->
-/store/show_basket/13
+/store/baskets/1/
 
 <h2>outputs</h2>
 
