@@ -33,7 +33,12 @@ GET                                         <!-- write your method -->
 ]
 </code></pre>
 
-<h3>note:</h3>
+<h3>note1:</h3>
+    paymentStatus:
+        'pr'-> 'processing'
+        'co'-> 'Completed'
+
+<h3>note2:</h3>
 <p>client must be request to the /store/basketproducts/< basketproduct_id >/ and get information of basket products </p>
 
 <h2>Status</h2>
