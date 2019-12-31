@@ -38,7 +38,7 @@ GET                                         <!-- write your method -->
 
 <h3>note:</h3>
 <p>client must be request to the /store/basketproducts/< basketproduct_id >/ and get information of basket products </p>
-example of output:
+<h2>example of output:</h2>
 <pre><code>[
     {
         "id": 1,
