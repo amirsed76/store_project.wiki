@@ -41,7 +41,7 @@ if basket is existed:
 </code></pre>
 
 <h3>note:</h3>
-<p>client must be request to the /store/goods/<'goods_id'> and get information of goods </p>
+<p>client must be request to the /store/basketproducts/< basketproduct_id >/ and get information of basket products </p>
 example of output:
 <pre><code>[
     {
@@ -56,5 +56,5 @@ example of output:
         "customer": 2
     }
 ]
-</pre></code>
+</code></pre>
 
