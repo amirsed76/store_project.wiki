@@ -1,7 +1,7 @@
 <h1>information of usecase </h1>
 show basket
 <h2>url</h2>
-/store/baskets/                           <!-- Write your url-->
+/store/baskets/< basket_id >/                     <!-- Write your url-->
 
 <h2>inputs</h2>
 <h3>method:</h3>
