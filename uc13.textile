@@ -11,7 +11,7 @@ GET                                         <!-- write your method -->
 
                                              <!-- write your format of input -->
 <pre><code>
-/store/show_basket/< basket_id >/
+/store/baskets/< basket_id >/
 </code></pre>
 <h3>example:</h3>                         
                                              <!-- write your example of input -->
